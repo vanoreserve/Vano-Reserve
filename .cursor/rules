@@ -1,0 +1,60 @@
+You are to build a production-quality restaurant reservation platform (Eatigo-style).
+
+
+
+Source of truth for requirements:
+
+- /docs/spec.md (I will add next)
+
+
+
+Stack Requirements:
+
+- Next.js 15 (App Router, RSC where appropriate)
+
+- TypeScript (strict)
+
+- TailwindCSS
+
+- ShadCN UI components
+
+- PostgreSQL with Prisma ORM
+
+- NextAuth (Email, Google, Apple, Facebook)
+
+- Resend for emails
+
+- Vercel deployment
+
+- Modular architecture
+
+
+
+Architecture Rules:
+
+- All business logic in /lib and /server directories
+
+- All UI components in /components/ui and /components/app
+
+- Database schema in /prisma/schema.prisma
+
+- Hooks in /hooks
+
+- API routes under /app/api/*
+
+- Use server actions when useful
+
+- Use edge-friendly patterns where possible
+
+
+
+Development Rules:
+
+- Follow /docs/spec.md literally.
+
+- When ambiguous, choose scalable + clean architecture.
+
+- Write clean, typed, production-ready code.
+
+- Never leave TODOs—write complete implementations.
+
